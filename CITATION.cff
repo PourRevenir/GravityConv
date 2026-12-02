@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use GravityConv in your research, please cite it as below."
+title: "GravityConv: fast 3D gravity vector and gradient-tensor forward modelling by circular convolution"
+abstract: >-
+  A Julia package that computes the gravity vector (gx, gy, gz) and the six
+  independent components of the gravity gradient tensor for a 3D density model
+  discretised into right rectangular prisms. The fast path evaluates the
+  convolution in the wavenumber domain with an FFT (circular convolution),
+  which scales as O(N log N); a direct summation path is provided as an
+  independent reference implementation.
+type: software
+license: MIT
+repository-code: "https://github.com/PourRevenir/GravityConv.jl"
+authors:
+  - family-names: "Yang"
+    given-names: "Yaokun"
+    email: "yangyaokun@csu.edu.cn"
+    affiliation: "Central South University"
+version: 0.1.0
+date-released: "2026-12-02"
